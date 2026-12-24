@@ -15,11 +15,13 @@
 </p>
 
 [![license](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE)
-[![version](https://img.shields.io/badge/version-0.1.0-orange.svg)](./Package.swift)
+[![status](https://img.shields.io/badge/status-essay%20%2B%20sketches-orange.svg)](#)
 [![swift](https://img.shields.io/badge/language-Swift%205.9-orange.svg)](https://swift.org)
 [![apple](https://img.shields.io/badge/Apple--native-blueviolet.svg)](#)
 [![combine](https://img.shields.io/badge/Combine--native-red.svg)](#)
 [![actors](https://img.shields.io/badge/actors--native-brightgreen.svg)](#)
+
+> **What is here:** this essay and the Swift sketches inside it. There is no package or source file yet, and the sketches have not been compiled or run. The runtime you can use is [quilt](https://github.com/SuperInstance/quilt).
 
 ---
 
